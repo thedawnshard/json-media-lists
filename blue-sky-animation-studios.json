@@ -1,0 +1,15 @@
+[
+  {"title":"Ice Age","year":2002,"imdb_id":"tt0268380","type":"movie"},
+  {"title":"Robots","year":2005,"imdb_id":"tt0358082","type":"movie"},
+  {"title":"Ice Age: The Meltdown","year":2006,"imdb_id":"tt0438097","type":"movie"},
+  {"title":"Dr. Seuss' Horton Hears a Who!","year":2008,"imdb_id":"tt0451079","type":"movie"},
+  {"title":"Ice Age: Dawn of the Dinosaurs","year":2009,"imdb_id":"tt1080016","type":"movie"},
+  {"title":"Rio","year":2011,"imdb_id":"tt1436562","type":"movie"},
+  {"title":"Ice Age: Continental Drift","year":2012,"imdb_id":"tt1667889","type":"movie"},
+  {"title":"Epic","year":2013,"imdb_id":"tt0848537","type":"movie"},
+  {"title":"Rio 2","year":2014,"imdb_id":"tt2357291","type":"movie"},
+  {"title":"The Peanuts Movie","year":2015,"imdb_id":"tt2452042","type":"movie"},
+  {"title":"Ice Age: Collision Course","year":2016,"imdb_id":"tt3416828","type":"movie"},
+  {"title":"Ferdinand","year":2017,"imdb_id":"tt3411444","type":"movie"},
+  {"title":"Spies in Disguise","year":2019,"imdb_id":"tt5814534","type":"movie"}
+]
